@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community | Cabanelas Place</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Cabanelas <span>Place</span></a>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="inquiries.html">Inquiries</a>
+      <a href="community.html">Community</a>
+      <a href="inquiries.html" class="nav-cta">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <span class="eyebrow">YOUR EXPERIENCE MATTERS</span>
+      <h1>Community and Contact</h1>
+      <p>Share your experience, leave a rating, or get in touch with us.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">CUSTOMER FEEDBACK</span>
+        <h2>Reviews and Ratings</h2>
+      </div>
+
+      <div id="reviews" class="reviews">
+        <p>Loading reviews...</p>
+      </div>
+
+      <div class="form-wrap">
+        <h2>Leave a Review</h2>
+        <form id="reviewForm">
+          <div class="field">
+            <label for="reviewName">Your Name</label>
+            <input type="text" id="reviewName" required>
+          </div>
+
+          <div class="field">
+            <label for="rating">Rating</label>
+            <select id="rating" required>
+              <option value="5">5 - Excellent</option>
+              <option value="4">4 - Very Good</option>
+              <option value="3">3 - Good</option>
+              <option value="2">2 - Fair</option>
+              <option value="1">1 - Poor</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="comment">Your Comment</label>
+            <textarea id="comment" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="button">Submit Review</button>
+          <p id="reviewStatus" class="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section light-section">
+      <div class="section-head">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2>Contact Information</h2>
+      </div>
+
+      <div class="cards">
+        <div class="card card-body">
+          <h3>Location</h3>
+          <p id="contactAddress">Add your resort address here</p>
+        </div>
+        <div class="card card-body">
+          <h3>Phone Number</h3>
+          <p id="contactPhone">Add your contact number</p>
+        </div>
+        <div class="card card-body">
+          <h3>Email</h3>
+          <p id="contactEmail">Add your business email</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <h2>Cabanelas Place</h2>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="inquiries.html">Inquiries</a>
+      <a href="community.html">Community</a>
+    </div>
+    <p>© 2026 Cabanelas Place. All rights reserved.</p>
+  </footer>
+
+  <script src="js/community.js"></script>
+</body>
+</html>
