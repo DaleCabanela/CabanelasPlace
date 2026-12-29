@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inquiries | Cabanelas Place</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Cabanelas <span>Place</span></a>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="inquiries.html">Inquiries</a>
+      <a href="community.html">Community</a>
+      <a href="inquiries.html" class="nav-cta">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <span class="eyebrow">PLAN YOUR VISIT</span>
+      <h1>Inquiries and Bookings</h1>
+      <p>Choose a package and send us your preferred booking details.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">OUR PACKAGES</span>
+        <h2>Choose Your Experience</h2>
+      </div>
+
+      <div class="cards">
+        <article class="card pricing">
+          <div class="card-body">
+            <h3>Day Tour</h3>
+            <p>Enjoy a relaxing day at Cabanelas Place.</p>
+            <div class="price" id="dayPrice">₱0</div>
+            <button class="button choose-package" data-package="Day Tour">Choose Package</button>
+          </div>
+        </article>
+
+        <article class="card pricing">
+          <div class="card-body">
+            <h3>Overnight Stay</h3>
+            <p>Spend more time relaxing and enjoying your stay.</p>
+            <div class="price" id="overnightPrice">₱0</div>
+            <button class="button choose-package" data-package="Overnight Stay">Choose Package</button>
+          </div>
+        </article>
+
+        <article class="card pricing">
+          <div class="card-body">
+            <h3>Events Package</h3>
+            <p>Celebrate birthdays, gatherings, and special occasions.</p>
+            <div class="price" id="eventPrice">₱0</div>
+            <button class="button choose-package" data-package="Events Package">Choose Package</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section light-section">
+      <div class="form-wrap">
+        <div class="section-head">
+          <span class="eyebrow">BOOKING REQUEST</span>
+          <h2>Send an Inquiry</h2>
+          <p>Submitting this form is a booking inquiry, not a confirmed reservation.</p>
+        </div>
+
+        <form id="inquiryForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" required>
+            </div>
+
+            <div class="field">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" required>
+            </div>
+
+            <div class="field">
+              <label for="phone">Contact Number</label>
+              <input type="tel" id="phone">
+            </div>
+
+            <div class="field">
+              <label for="package">Package *</label>
+              <select id="package" required>
+                <option value="">Select a package</option>
+                <option>Day Tour</option>
+                <option>Overnight Stay</option>
+                <option>Events Package</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="date">Preferred Date *</label>
+              <input type="date" id="date" required>
+            </div>
+
+            <div class="field">
+              <label for="guests">Number of Guests</label>
+              <input type="number" id="guests" min="1" value="1">
+            </div>
+
+            <div class="field full">
+              <label for="message">Additional Details</label>
+              <textarea id="message" rows="5" placeholder="Tell us more about your plans."></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="button">Submit Inquiry</button>
+          <p id="inquiryStatus" class="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <h2>Cabanelas Place</h2>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="inquiries.html">Inquiries</a>
+      <a href="community.html">Community</a>
+    </div>
+    <p>© 2026 Cabanelas Place. All rights reserved.</p>
+  </footer>
+
+  <script src="js/inquiries.js"></script>
+</body>
+</html>
