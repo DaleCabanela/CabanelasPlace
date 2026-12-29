@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | Cabanelas Place</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <a href="index.html" class="logo">Cabanelas <span>Admin</span></a>
+    <a href="index.html">View Website</a>
+  </header>
+
+  <main class="admin-main">
+    <section id="loginSection" class="admin-login">
+      <h1>Admin Login</h1>
+      <p>Enter your authorized email to receive a verification code.</p>
+
+      <form id="requestCodeForm">
+        <div class="field">
+          <label for="adminEmail">Admin Email</label>
+          <input type="email" id="adminEmail" required>
+        </div>
+        <button class="button" type="submit">Send Verification Code</button>
+      </form>
+
+      <form id="verifyCodeForm" class="hidden">
+        <div class="field">
+          <label for="adminCode">Verification Code</label>
+          <input type="text" id="adminCode" maxlength="6" required>
+        </div>
+        <button class="button" type="submit">Verify and Login</button>
+      </form>
+
+      <p id="loginStatus" class="status"></p>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <div class="admin-heading">
+        <div>
+          <span class="eyebrow">CABANELAS PLACE</span>
+          <h1>Admin Dashboard</h1>
+        </div>
+        <button class="button outline" id="logoutButton">Logout</button>
+      </div>
+
+      <nav class="admin-tabs">
+        <button data-tab="overview" class="active">Overview</button>
+        <button data-tab="bookings">Bookings</button>
+        <button data-tab="pricing">Pricing</button>
+        <button data-tab="announcement">Announcement</button>
+        <button data-tab="information">Site Information</button>
+        <button data-tab="reviews">Reviews</button>
+      </nav>
+
+      <section id="overview" class="admin-section">
+        <h2>Overview</h2>
+        <div class="admin-cards">
+          <div class="admin-card">
+            <span>Total Inquiries</span>
+            <strong id="totalInquiries">0</strong>
+          </div>
+          <div class="admin-card">
+            <span>Pending Inquiries</span>
+            <strong id="pendingInquiries">0</strong>
+          </div>
+          <div class="admin-card">
+            <span>Confirmed Bookings</span>
+            <strong id="confirmedInquiries">0</strong>
+          </div>
+          <div class="admin-card">
+            <span>Reviews to Check</span>
+            <strong id="pendingReviews">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="bookings" class="admin-section hidden">
+        <h2>Booking Inquiries</h2>
+        <div id="bookingList"></div>
+      </section>
+
+      <section id="pricing" class="admin-section hidden">
+        <h2>Manage Package Prices</h2>
+        <form id="pricingForm" class="admin-form">
+          <div class="field">
+            <label for="dayPriceInput">Day Tour Price (₱)</label>
+            <input type="number" id="dayPriceInput" min="0">
+          </div>
+          <div class="field">
+            <label for="overnightPriceInput">Overnight Stay Price (₱)</label>
+            <input type="number" id="overnightPriceInput" min="0">
+          </div>
+          <div class="field">
+            <label for="eventPriceInput">Events Package Price (₱)</label>
+            <input type="number" id="eventPriceInput" min="0">
+          </div>
+          <button class="button">Save Prices</button>
+          <p id="pricingStatus" class="status"></p>
+        </form>
+      </section>
+
+      <section id="announcement" class="admin-section hidden">
+        <h2>Special Announcement</h2>
+        <form id="announcementForm" class="admin-form">
+          <div class="field">
+            <label for="announcementEnabled">Announcement Status</label>
+            <select id="announcementEnabled">
+              <option value="false">Disabled</option>
+              <option value="true">Enabled</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="announcementTitleInput">Title</label>
+            <input type="text" id="announcementTitleInput">
+          </div>
+          <div class="field">
+            <label for="announcementMessageInput">Message</label>
+            <textarea id="announcementMessageInput" rows="4"></textarea>
+          </div>
+          <div class="field">
+            <label for="announcementButtonInput">Button Text</label>
+            <input type="text" id="announcementButtonInput">
+          </div>
+          <div class="field">
+            <label for="announcementLinkInput">Button Destination</label>
+            <input type="text" id="announcementLinkInput">
+          </div>
+          <button class="button">Save Announcement</button>
+          <p id="announcementStatus" class="status"></p>
+        </form>
+      </section>
+
+      <section id="information" class="admin-section hidden">
+        <h2>Website Information</h2>
+        <form id="informationForm" class="admin-form">
+          <div class="field">
+            <label for="siteName">Business Name</label>
+            <input type="text" id="siteName">
+          </div>
+          <div class="field">
+            <label for="siteTagline">Tagline</label>
+            <input type="text" id="siteTagline">
+          </div>
+          <div class="field">
+            <label for="siteAddress">Address</label>
+            <input type="text" id="siteAddress">
+          </div>
+          <div class="field">
+            <label for="sitePhone">Contact Number</label>
+            <input type="text" id="sitePhone">
+          </div>
+          <div class="field">
+            <label for="siteEmail">Business Email</label>
+            <input type="email" id="siteEmail">
+          </div>
+          <button class="button">Save Information</button>
+          <p id="informationStatus" class="status"></p>
+        </form>
+      </section>
+
+      <section id="reviews" class="admin-section hidden">
+        <h2>Customer Reviews</h2>
+        <div id="reviewList"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
